@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>COA Visual Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="lab.js"></script>
+</head>
+<body>
+  <main>
+    <header><p class="course">Computer Organization and Architecture</p><h1>COA Visual Lab</h1><p>Explore how an 8-bit register stores and adds numbers.</p></header>
+    <section aria-labelledby="conversion">
+      <h2 id="conversion">Interpret one byte</h2>
+      <label>Unsigned decimal <input id="value" type="number" min="0" max="255" step="1" value="255" required></label>
+      <div id="interpretation" aria-live="polite"></div>
+    </section>
+    <section aria-labelledby="addition">
+      <h2 id="addition">Add two bytes</h2>
+      <div class="inputs">
+        <label>Byte A <input id="a" type="number" min="0" max="255" step="1" value="255" required></label>
+        <label>Byte B <input id="b" type="number" min="0" max="255" step="1" value="1" required></label>
+      </div>
+      <div id="result" aria-live="polite"></div>
+    </section>
+    <footer>Compiled by Yahya A. · Dire Dawa University</footer>
+  </main>
+</body>
+</html>
